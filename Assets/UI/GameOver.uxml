@@ -1,0 +1,9 @@
+<engine:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:engine="UnityEngine.UIElements" xmlns:editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/Styles/style.uss?fileID=7433441132597879392&amp;guid=5616993cfa78b314981aee93910291b9&amp;type=3#style" />
+    <engine:VisualElement name="MainPanel" style="flex-grow: 1; background-color: rgba(0, 0, 0, 0.53); align-items: center; margin-top: 0; padding-top: 241px;">
+        <engine:Label text="Fim de jogo" style="font-size: 212px; color: rgb(255, 255, 255);" />
+        <engine:Button text="Reiniciar" name="RetryButton" class="button" style="margin-top: 50px; min-width: 400px; min-height: 100px; max-width: 400px; max-height: 100px; background-color: rgb(40, 255, 84); border-top-left-radius: 23px; border-top-right-radius: 23px; border-bottom-right-radius: 23px; border-bottom-left-radius: 23px; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; font-size: 60px; -unity-font-definition: url(&quot;project://database/Assets/UI%20Toolkit/UnityThemes/UnityDefaultRuntimeTheme.tss?fileID=2230732570650464555&amp;guid=dd947660dc509c9408aa8a72f5c84c90&amp;type=3#NotInter-Regular&quot;);" />
+        <engine:Button text="Menu" name="MenuButton" class="button" style="background-color: rgb(255, 54, 40);" />
+        <engine:Label text="Carregando..." name="LoadingLabel" class="loading" style="visibility: hidden;" />
+    </engine:VisualElement>
+</engine:UXML>
